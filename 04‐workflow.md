@@ -17,11 +17,11 @@
     - создать PR **b** -> **develop** ([/cib](https://github.com/robvanderleek/create-issue-branch))
     - прогнать тесты и прочие проверки (ci)
     - сделать **squash**
-        - комит должен содержать: `Closes: #{issueId}`
-        - комит должен соответствовать [соглашению](https://www.conventionalcommits.org/ru/v1.0.0/)
+        - commit должен содержать: `Closes: #{issueId}`
+        - commit должен соответствовать [соглашению](https://www.conventionalcommits.org/ru/v1.0.0/)
         - в случае **squash** заголовок должен соответствовать заголовку задачи и включать номер PR(стандартное
           поведение для github)
-- **`TODO`** пометить задачу "отработаной"
+- **`TODO`** пометить задачу "отработанной"
 
 ## Добавление нового исправления(TODO)
 
@@ -31,18 +31,18 @@
 
 - создать ветку **rc** из **develop**
 - создать rc версию продукта (ci)
-- пометить задачу как опубликованую в **rc**(ci)
+- пометить задачу как опубликованную в **rc**(ci)
 - создать PR в **master**(gitflow)
 
 ## Выкатка релиза(TODO)
 
-- мержим PR **rc** -> **develop**
+- merge PR **rc** -> **develop**
 - уничтожение ветки **rc**(github)
 - сборка стабильной версии(ci)
     - публикация
     - обновление changelog
     - обновление лицензий
-- пометить задачу как опубликованую в **master**(ci)
+- пометить задачу как опубликованную в **master**(ci)
 - закрыть задачу(github: closes commit)
 - синхронизация **master** -> **develop** через PR(gitflow)
 
@@ -75,7 +75,7 @@ git push -u origin feature/issue-{ID}-{short_describe}
 Когда в ветке разработки уже есть новые функции и требуется исправление в *production* окружении, тогда:
 
 - создать *hotfix branch* из **master**
-- закомитить исправления с сообщением `fix: what was fixed`
+- создать commit исправления с сообщением `fix: what was fixed`
 - создать PR в **master**
 
 ## Pull Request
